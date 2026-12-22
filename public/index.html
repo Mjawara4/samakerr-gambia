@@ -3,40 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SamaKerr — The Gambia Construction Cost Index &amp; Verification Desk</title>
-  <meta name="description" content="2026 Gambian building material prices (GMD/GBP/USD/EUR), Bill of Quantities estimator, anti-scam contractor quote auditor, and Alkalo/Lands Office verification desk for the Gambian diaspora." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171311'/%3E%3Crect x='21' y='21' width='6' height='6' fill='%239e3818'/%3E%3Ctext x='13' y='22' text-anchor='middle' fill='%23f6f0e6' font-family='Georgia,serif' font-size='18'%3ES%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <title>SamaKerr — Build in The Gambia with Clarity</title>
+  <meta name="description" content="Real 2026 Gambian building material prices, instant house cost estimates, contractor quote checks, and land verification for the Gambian diaspora." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ffffff'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Full-Width Kombo Commodities Exchange Ticker -->
-  <div class="market-ribbon">
-    <div class="container">
-      <div class="fx-ticker" id="fx-ticker">
-        <span>1 GBP = <strong>D94.94</strong></span>
-        <span>1 EUR = <strong>D79.49</strong></span>
-        <span>1 USD = <strong>D74.50</strong></span>
-        <span>Cement 50kg: <strong>D420</strong></span>
-        <span>6" Block: <strong>D42</strong></span>
-      </div>
-    </div>
-  </div>
-
   <header class="site-header">
     <div class="container header-inner">
       <a href="#estimator" class="brand" id="brand-home">
-        <span class="brand-name">SAMAKERR</span>
-        <span class="brand-sub">Banjul · Kombo Coast</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>SamaKerr</span>
       </a>
 
       <nav class="nav-tabs" aria-label="Main Navigation">
-        <button type="button" class="nav-tab active" data-view="estimator">BOQ Cost Index</button>
-        <button type="button" class="nav-tab" data-view="auditor">Quote Auditor</button>
-        <button type="button" class="nav-tab" data-view="land">Land, Suppliers &amp; Fees</button>
-        <button type="button" class="nav-tab" data-view="operator">Operator Desk</button>
+        <button type="button" class="nav-tab active" data-view="estimator">Estimator</button>
+        <button type="button" class="nav-tab" data-view="auditor">Quote Check</button>
+        <button type="button" class="nav-tab" data-view="land">Land &amp; Services</button>
+        <button type="button" class="nav-tab" data-view="operator">Operator</button>
       </nav>
 
       <div class="currency-switch" role="group" aria-label="Display Currency">
@@ -48,578 +32,545 @@
     </div>
   </header>
 
-  <main class="container">
-    <!-- VIEW 1: GAMBIA HOUSE COST & BOQ ESTIMATOR -->
+  <main>
+    <!-- VIEW 1: CALM HERO + BOQ ESTIMATOR -->
     <section id="view-estimator" class="view-panel active">
-      <div class="cover-spread">
-        <div>
-          <p class="kicker">The Gambia · Diaspora Quantity Surveying &amp; Verification</p>
-          <h1>Know the <em>true Dalasi cost</em> before you lay a single block.</h1>
-          <p class="hero-lead">
-            Independent 2026 depot pricing across Brusubi, Brufut, Sukuta, Brikama, Tanji, and the Provinces.
-            Calculate your Bill of Quantities, benchmark contractor quotes, and protect family remittances with stage-gated release checks.
-          </p>
-          <div class="cover-facts">
-            <div class="cover-fact">
-              <strong>13 Items</strong>
-              <span>Live Kombo depot index</span>
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div>
+            <h1>Build in The Gambia with clarity.</h1>
+            <p class="hero-lead">
+              Real 2026 Kombo depot prices, instant house cost estimates, and contractor quote checks—so diaspora money goes straight into your home.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#boq-workbench" class="btn btn-teal">Estimate my build</a>
+              <button type="button" class="btn btn-outline" id="btn-hero-auditor">Check a contractor quote</button>
             </div>
-            <div class="cover-fact">
-              <strong>7 Zones</strong>
-              <span>Regional haulage math</span>
-            </div>
-            <div class="cover-fact">
-              <strong>24 hrs</strong>
-              <span>Verified quote turnaround</span>
+
+            <div class="fx-footnote" id="fx-ticker">
+              <span>1 GBP = <strong>D94.94</strong></span>
+              <span>1 EUR = <strong>D79.49</strong></span>
+              <span>1 USD = <strong>D74.50</strong></span>
+              <span>Cement: <strong>D420/bag</strong></span>
             </div>
           </div>
-        </div>
 
-        <figure class="editorial-plate">
-          <img src="/hero-villa.jpg" alt="Modern West African coastal villa under construction in Brufut, The Gambia" />
-          <figcaption>
-            <span>FIG. 01 — BRUFUT HEIGHTS, WEST COAST REGION</span>
-            <strong>2026 KOMBO BENCHMARK</strong>
-          </figcaption>
-        </figure>
+          <img src="/hero-villa.jpg" alt="Modern coastal house under construction in Brufut, The Gambia" class="hero-photo" />
+        </div>
       </div>
 
-      <div class="split-grid">
-        <div class="panel sticky-panel">
-          <div class="panel-head">
-            <h2 class="card-title">Project Specification</h2>
-            <span class="panel-index">BOQ WORKSHEET</span>
+      <div class="soft-band" id="boq-workbench">
+        <div class="container">
+          <div class="section-head">
+            <h2>2026 Gambia House Cost Estimator</h2>
+            <p>Choose your building size, location, and utilities for a real stage-by-stage budget in Dalasi and your currency.</p>
           </div>
 
-          <form id="estimator-form" class="form-grid">
-            <div class="field">
-              <label for="est-type">Building Typology</label>
-              <select id="est-type">
-                <option value="two_bed">2-Bedroom Starter Bungalow (95 m²)</option>
-                <option value="three_bed" selected>3-Bedroom Family Bungalow (135 m²)</option>
-                <option value="four_bed">4-Bedroom Modern Diaspora Villa (180 m²)</option>
-                <option value="storey_shell">Two-Storey Duplex (260 m² Total Floor)</option>
-                <option value="compound_wall">Compound Perimeter Fence Wall (25m × 25m)</option>
-              </select>
+          <div class="split-grid">
+            <div class="card sticky-card">
+              <h3 class="card-title">Project details</h3>
+              <p class="card-sub">Adjust any option to recalculate live.</p>
+
+              <form id="estimator-form" class="form-grid">
+                <div class="field">
+                  <label for="est-type">House type</label>
+                  <select id="est-type">
+                    <option value="two_bed">2-Bedroom Bungalow (95 m²)</option>
+                    <option value="three_bed" selected>3-Bedroom Family Bungalow (135 m²)</option>
+                    <option value="four_bed">4-Bedroom Diaspora Villa (180 m²)</option>
+                    <option value="storey_shell">Two-Storey Duplex (260 m²)</option>
+                    <option value="compound_wall">Compound Fence Wall (25m × 25m)</option>
+                  </select>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="est-zone">Plot location</label>
+                    <select id="est-zone">
+                      <option value="brusubi">Brusubi / Coastal Rd</option>
+                      <option value="brufut" selected>Brufut / Kerr Serign</option>
+                      <option value="sukuta">Sukuta / Bijilo</option>
+                      <option value="brikama">Brikama / Jambanjelly</option>
+                      <option value="tanji">Tanji / Gunjur</option>
+                      <option value="banjul">Banjul / Kanifing</option>
+                      <option value="provinces">Farafenni / Basse</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="est-finish">Finish level</label>
+                    <select id="est-finish">
+                      <option value="standard">Standard Local</option>
+                      <option value="diaspora_mid" selected>Mid-Range Diaspora</option>
+                      <option value="luxury">Coastal Luxury</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="check-toggles">
+                  <label class="toggle-item">
+                    <input type="checkbox" id="est-borehole" checked />
+                    <span>Borehole + Pump + 2,000L Tank (~D138k)</span>
+                  </label>
+                  <label class="toggle-item">
+                    <input type="checkbox" id="est-solar" checked />
+                    <span>5kVA Hybrid Solar Backup (~D220k)</span>
+                  </label>
+                  <label class="toggle-item">
+                    <input type="checkbox" id="est-wall" />
+                    <span>Compound Fence Wall (~D325k)</span>
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn-teal">Recalculate estimate</button>
+              </form>
             </div>
 
-            <div class="form-row-2">
-              <div class="field">
-                <label for="est-zone">Plot Zone / Haulage</label>
-                <select id="est-zone">
-                  <option value="brusubi">Brusubi / Coastal Road</option>
-                  <option value="brufut" selected>Brufut / Kerr Serign / Kololi</option>
-                  <option value="sukuta">Sukuta / Bijilo / Old Yundum</option>
-                  <option value="brikama">Brikama / Jambanjelly</option>
-                  <option value="tanji">Tanji / Tujereng / Gunjur</option>
-                  <option value="banjul">Banjul / Kanifing / Serrekunda</option>
-                  <option value="provinces">Farafenni / Soma / Basse (Provinces)</option>
-                </select>
+            <div class="card" id="estimate-output">
+              <div class="total-banner">
+                <div>
+                  <div class="total-meta" id="est-summary-label">3-Bedroom Family Bungalow · Brufut</div>
+                  <div class="total-gmd" id="est-total-gmd">D0</div>
+                </div>
+                <div style="text-align:right;">
+                  <div class="total-foreign" id="est-total-foreign">£0</div>
+                  <div class="total-meta" id="est-per-sqm">Includes 12% cement/FX buffer</div>
+                </div>
               </div>
-              <div class="field">
-                <label for="est-finish">Finish Specification</label>
-                <select id="est-finish">
-                  <option value="standard">Standard Local Finish (Zinc)</option>
-                  <option value="diaspora_mid" selected>Mid-Range Diaspora (Decrabond + Tiles)</option>
-                  <option value="luxury">Executive Coastal Luxury</option>
-                </select>
+
+              <h3 class="card-title" style="margin-bottom:10px;">Safe stage-by-stage payment schedule</h3>
+              <div id="est-stages" class="stage-list"></div>
+
+              <details class="qty-disclosure">
+                <summary>View estimated material quantities (cement, blocks, iron rods, sand)</summary>
+                <div style="overflow-x:auto;">
+                  <table class="clean-table">
+                    <thead>
+                      <tr>
+                        <th>Material</th>
+                        <th>Qty</th>
+                        <th>Unit</th>
+                        <th>Total</th>
+                      </tr>
+                    </thead>
+                    <tbody id="est-quantities"></tbody>
+                  </table>
+                </div>
+              </details>
+
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button type="button" class="btn btn-teal btn-sm" id="btn-copy-boq">Copy BOQ</button>
+                <a id="btn-wa-boq" class="btn btn-outline btn-sm" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-go-auditor">Audit a contractor quote</button>
               </div>
             </div>
-
-            <div class="check-toggles">
-              <label class="toggle-item">
-                <input type="checkbox" id="est-borehole" checked />
-                <span>Borehole Drilling + Submersible Pump + 2,000L Tank (~D138,000)</span>
-              </label>
-              <label class="toggle-item">
-                <input type="checkbox" id="est-solar" checked />
-                <span>5kVA Hybrid Solar System for NAWEC Backup (~D220,000)</span>
-              </label>
-              <label class="toggle-item">
-                <input type="checkbox" id="est-wall" />
-                <span>Compound Perimeter Fence Wall (~D325,000)</span>
-              </label>
-            </div>
-
-            <button type="submit" class="btn btn-terra">Recalculate 2026 Gambia BOQ</button>
-          </form>
-        </div>
-
-        <div class="panel-subtle" id="estimate-output">
-          <div class="total-banner">
-            <div>
-              <div class="total-meta" id="est-summary-label">3-Bedroom Family Bungalow · Brufut</div>
-              <div class="total-gmd" id="est-total-gmd">D0</div>
-            </div>
-            <div style="text-align:right;">
-              <div class="total-foreign" id="est-total-foreign">£0</div>
-              <div class="total-meta" id="est-per-sqm">Includes 12% cement/FX buffer</div>
-            </div>
-          </div>
-
-          <p class="kicker" style="margin-bottom:8px;">Stage-Gated Disbursement Schedule</p>
-          <div id="est-stages" class="stage-list"></div>
-
-          <p class="kicker" style="margin-bottom:8px;">Core Material Quantities</p>
-          <div style="overflow-x:auto; margin-bottom:20px;">
-            <table class="clean-table">
-              <thead>
-                <tr>
-                  <th>Material</th>
-                  <th>Est. Qty</th>
-                  <th>Unit (GMD)</th>
-                  <th>Total (GMD)</th>
-                </tr>
-              </thead>
-              <tbody id="est-quantities"></tbody>
-            </table>
-          </div>
-
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <button type="button" class="btn btn-teal btn-sm" id="btn-copy-boq">Copy BOQ Summary</button>
-            <a id="btn-wa-boq" class="btn btn-outline btn-sm" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
-            <button type="button" class="btn btn-terra btn-sm" id="btn-go-auditor">Audit a Contractor Quote</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- VIEW 2: ANTI-SCAM CONTRACTOR QUOTE AUDITOR -->
-    <section id="view-auditor" class="view-panel">
-      <div class="auditor-intro">
-        <div>
-          <p class="kicker">Anti-Overcharge &amp; Quality Audit</p>
-          <h1>Benchmark any contractor quote against <em>real</em> depot rates.</h1>
-          <p class="hero-lead" style="margin-bottom:0;">
-            Paste line items straight from WhatsApp. SamaKerr flags inflated cement, rod, and sand markups—as well as dangerously cheap quotes that signal weak sandcrete blocks or coastal beach sand—then produces a printable verification certificate and polite WhatsApp reply.
-          </p>
+    <!-- VIEW 2: ANTI-SCAM QUOTE CHECKER -->
+    <section id="view-auditor" class="view-panel section-pad">
+      <div class="container">
+        <div class="section-head">
+          <h1>Check a contractor's quote before you transfer.</h1>
+          <p>Paste line items from WhatsApp to spot inflated Kombo prices or suspiciously cheap weak blocks—plus get a polite WhatsApp reply.</p>
         </div>
 
-        <figure class="editorial-plate auditor-plate">
-          <img src="/materials-detail.jpg" alt="Architectural blueprint, measuring tape, and stacked sandcrete blocks on a Gambian site table" />
-          <figcaption>
-            <span>FIG. 02 — SITE BOQ &amp; BLOCK INSPECTION</span>
-            <strong>KOMBO NORTH</strong>
-          </figcaption>
-        </figure>
-      </div>
+        <div class="split-grid">
+          <div class="card">
+            <h2 class="card-title">Paste quote lines</h2>
+            <p class="card-sub">One item per line: <code>quantity item @ price_in_GMD</code></p>
 
-      <div class="split-grid">
-        <div class="panel">
-          <div class="panel-head">
-            <h2 class="card-title">Contractor Quote Input</h2>
-            <span class="panel-index">LINE AUDIT</span>
-          </div>
-          <p class="card-sub">One item per line: <code>quantity item @ price_in_GMD</code></p>
-
-          <form id="quote-form" class="form-grid">
-            <div class="form-row-2">
-              <div class="field">
-                <label for="qa-project">Project Reference</label>
-                <input type="text" id="qa-project" value="Brufut 3-Bed Foundation &amp; Walls" required />
+            <form id="quote-form" class="form-grid">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="qa-project">Project name</label>
+                  <input type="text" id="qa-project" value="Brufut 3-Bed Build" required />
+                </div>
+                <div class="field">
+                  <label for="qa-contractor">Contractor name</label>
+                  <input type="text" id="qa-contractor" placeholder="e.g. Lamin" />
+                </div>
               </div>
+
               <div class="field">
-                <label for="qa-contractor">Contractor / Caretaker</label>
-                <input type="text" id="qa-contractor" placeholder="e.g. Lamin" />
+                <label for="qa-zone">Site location</label>
+                <select id="qa-zone">
+                  <option value="brusubi">Brusubi / Coastal Rd</option>
+                  <option value="brufut" selected>Brufut / Kerr Serign</option>
+                  <option value="sukuta">Sukuta / Bijilo</option>
+                  <option value="brikama">Brikama / Jambanjelly</option>
+                  <option value="tanji">Tanji / Gunjur</option>
+                  <option value="banjul">Banjul / Kanifing</option>
+                  <option value="provinces">Farafenni / Basse</option>
+                </select>
               </div>
-            </div>
 
-            <div class="field">
-              <label for="qa-zone">Site Location</label>
-              <select id="qa-zone">
-                <option value="brusubi">Brusubi / Coastal Road</option>
-                <option value="brufut" selected>Brufut / Kerr Serign / Kololi</option>
-                <option value="sukuta">Sukuta / Bijilo / Old Yundum</option>
-                <option value="brikama">Brikama / Jambanjelly</option>
-                <option value="tanji">Tanji / Tujereng / Gunjur</option>
-                <option value="banjul">Banjul / Kanifing / Serrekunda</option>
-                <option value="provinces">Farafenni / Soma / Basse (Provinces)</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="qa-raw">Quote Line Items (in GMD)</label>
-              <textarea id="qa-raw" rows="7" class="mono" style="font-size:0.82rem;" required>350 bags cement @ 620
+              <div class="field">
+                <label for="qa-raw">Quote items (in GMD)</label>
+                <textarea id="qa-raw" rows="6" class="mono" style="font-size:0.84rem;" required>350 bags cement @ 620
 3200 6-inch blocks @ 56
 95 12mm iron rods @ 585
 4 trips white sand @ 14500
 3 trips basalt gravel @ 24000
 180 decrabond sheets @ 690</textarea>
-            </div>
+              </div>
 
-            <div style="display:flex; gap:10px; flex-wrap:wrap;">
-              <button type="submit" class="btn btn-terra" id="btn-audit-quote">Run Depot Audit</button>
-              <button type="button" class="btn btn-outline btn-sm" id="btn-load-cheap-scam">Load Cheap-Block Risk Test</button>
-            </div>
-            <div id="qa-alert" class="alert-banner" role="alert"></div>
-          </form>
-        </div>
-
-        <div class="panel-subtle" id="qa-result-card">
-          <div id="qa-empty" style="color:var(--ink-muted); padding:24px 0;">
-            Click <strong>Run Depot Audit</strong> to benchmark the Brufut contractor quote (or paste your own WhatsApp lines).
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button type="submit" class="btn btn-teal" id="btn-audit-quote">Audit quote</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-load-cheap-scam">Test cheap-block risk</button>
+              </div>
+              <div id="qa-alert" class="alert-banner" role="alert"></div>
+            </form>
           </div>
-          <div id="qa-results" hidden>
-            <div class="total-banner">
-              <div>
-                <div class="total-meta" id="qa-risk-banner">RISK VERDICT</div>
-                <div class="total-gmd" id="qa-savings-gmd">Save D0</div>
+
+          <div class="card" id="qa-result-card">
+            <div id="qa-empty" style="color:var(--ink-2); padding:20px 0;">
+              Click <strong>Audit quote</strong> to benchmark the sample Brufut quote against 2026 depot rates, or paste your own WhatsApp quote.
+            </div>
+            <div id="qa-results" hidden>
+              <div class="total-banner">
+                <div>
+                  <div class="total-meta" id="qa-risk-banner">RISK VERDICT</div>
+                  <div class="total-gmd" id="qa-savings-gmd">Save D0</div>
+                </div>
+                <div style="text-align:right;">
+                  <div class="total-foreign" id="qa-savings-fx">£0 saved</div>
+                  <div class="total-meta" id="qa-compare-meta">Quoted vs Fair</div>
+                </div>
               </div>
-              <div style="text-align:right;">
-                <div class="total-foreign" id="qa-savings-fx">£0 saved</div>
-                <div class="total-meta" id="qa-compare-meta">Quoted vs Fair</div>
+
+              <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px;">
+                <a id="btn-qa-pdf" class="btn btn-outline btn-sm" href="#" target="_blank" rel="noopener">Printable PDF</a>
+                <a id="btn-qa-wa-launch" class="btn btn-teal btn-sm" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-copy-wa">Copy reply</button>
               </div>
-            </div>
 
-            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px;">
-              <a id="btn-qa-pdf" class="btn btn-outline btn-sm" href="#" target="_blank" rel="noopener">Printable PDF Certificate</a>
-              <a id="btn-qa-wa-launch" class="btn btn-teal btn-sm" href="#" target="_blank" rel="noopener">Open Reply in WhatsApp</a>
-              <button type="button" class="btn btn-outline btn-sm" id="btn-copy-wa">Copy Text</button>
-            </div>
+              <div style="overflow-x:auto; margin-bottom:20px;">
+                <table class="clean-table">
+                  <thead>
+                    <tr>
+                      <th>Item</th>
+                      <th>Quoted</th>
+                      <th>2026 Fair</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="qa-items-body"></tbody>
+                </table>
+              </div>
 
-            <div style="overflow-x:auto; margin-bottom:20px;">
-              <table class="clean-table">
-                <thead>
-                  <tr>
-                    <th>Line Item</th>
-                    <th>Quoted</th>
-                    <th>2026 Fair</th>
-                    <th>Verdict</th>
-                  </tr>
-                </thead>
-                <tbody id="qa-items-body"></tbody>
-              </table>
+              <strong style="font-size:0.88rem;">Suggested WhatsApp reply</strong>
+              <div id="qa-wa-script" class="script-box"></div>
             </div>
-
-            <p class="kicker" style="margin-bottom:4px;">Drafted WhatsApp Negotiation Message</p>
-            <div id="qa-wa-script" class="script-box"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- VIEW 3: LAND VERIFICATION, VERIFIED SUPPLIERS & FEE SCHEDULE -->
-    <section id="view-land" class="view-panel">
-      <div style="padding-bottom:28px; margin-bottom:32px; border-bottom:1px solid var(--rule-strong);">
-        <p class="kicker">Land Protection · Direct Suppliers · Chartered Fees</p>
-        <h1>Verify title &amp; pay suppliers <em>directly</em>—never through guesswork.</h1>
-        <p class="hero-lead" style="margin-bottom:0;">
-          Score your customary or leasehold plot against Gambia's mandatory Alkalo, Area Council (KMC/BAC), Physical Planning, and Lands Office steps.
-        </p>
-      </div>
+    <!-- VIEW 3: LAND CHECK, SUPPLIERS & SERVICES -->
+    <section id="view-land" class="view-panel section-pad">
+      <div class="container">
+        <div class="section-head">
+          <h1>Land verification &amp; independent audits.</h1>
+          <p>Verify Alkalo, Area Council (KMC/BAC), and Lands Office records before paying—or book a 24-hour SamaKerr review.</p>
+        </div>
 
-      <div class="panel" style="margin-bottom:36px;">
-        <div class="panel-head" style="flex-wrap:wrap;">
-          <div>
-            <h2 class="card-title">8-Point Gambia Land Due-Diligence Protocol</h2>
+        <div class="card" style="margin-bottom:44px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+            <div>
+              <h2 class="card-title">8-Point Gambia Land Safety Check</h2>
+              <p class="card-sub" style="margin-bottom:0;">Tick every step you have verified with independent proof.</p>
+            </div>
+            <div id="land-score-badge" class="badge badge-overpriced" style="font-size:0.82rem; padding:6px 12px;">0/8 Verified — High Risk</div>
           </div>
-          <div id="land-score-badge" class="badge badge-overpriced" style="font-size:0.78rem; padding:6px 11px;">0/8 Verified — High Scam Risk</div>
+
+          <div class="land-list" id="land-checklist">
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>1. Neighbor Walk:</strong> Spoke directly with adjacent plot owners to confirm zero boundary or family disputes.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>2. Village Alkalo Confirmation:</strong> Verified customary ownership directly with the area Alkalo.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>3. Area Council Rates Receipts (KMC / BAC):</strong> Checked original land rates receipts at the Area Council office.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>4. Independent Licensed Surveyor:</strong> Confirmed GPS beacons and checked for road reserves or wetlands.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>5. Physical Planning &amp; Lands Office Search:</strong> Confirmed lease/title status, caveats, and zoning.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>6. Seller ID &amp; Family Consent:</strong> Matched national ID/passport and collected co-heir consent signatures.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>7. Stamped Transfer Deed &amp; Stamp Duty (2–5%):</strong> Independent lawyer prepared deed and registry filing.</span></label>
+            <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>8. Traceable Payment Only:</strong> Paid via bank transfer or verified Wave/QMoney receipt matching the legal owner.</span></label>
+          </div>
         </div>
 
-        <div class="land-list" id="land-checklist">
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>01. Neighbor &amp; Boundary Walk:</strong> Spoke directly with adjacent plot owners (not the seller's broker) to confirm zero boundary or family dispute.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>02. Village Alkalo Confirmation:</strong> Verified customary ownership directly with the area Alkalo and reviewed the Transfer of Ownership record.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>03. Area Council Rates Receipts (KMC / BAC):</strong> Verified original current and prior-year land rates receipts at the Area Council office.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>04. Independent Licensed Surveyor &amp; Sketch Plan:</strong> Appointed your own surveyor to confirm GPS beacons and check road reserves/wetlands.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>05. Department of Physical Planning &amp; Lands Office Search:</strong> Verified lease/title status, caveats, and residential zoning at Banjul/Kombo Lands Office.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>06. Seller National ID / Passport &amp; Family Consent:</strong> Matched government ID to papers and collected signed consent from all co-heirs.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>07. Stamped Transfer Deed &amp; Stamp Duty (2–5%):</strong> Independent lawyer prepared assignment/transfer with Stamp Duty and Land Registry lodging.</span></label>
-          <label class="land-item"><input type="checkbox" class="land-cb" /><span><strong>08. Traceable Payment Only:</strong> Paid via bank transfer or verified Wave/QMoney receipt matching the legal owner's name—never unreceipted cash.</span></label>
-        </div>
-      </div>
-
-      <div style="margin-bottom:40px;">
-        <p class="kicker">Direct Pro-Forma Network</p>
-        <h2 class="card-title" style="font-size:1.8rem; margin-bottom:6px;">Verified Gambian Supply &amp; Engineering Categories</h2>
-        <p class="card-sub">Request stamped pro-forma invoices directly from Kombo depots, solar engineers, and surveyors.</p>
+        <h2 class="card-title" style="font-size:1.45rem; margin-bottom:6px;">Verified Gambian Supply Categories</h2>
+        <p class="card-sub">Request direct stamped pro-forma invoices without middleman markups.</p>
         <div id="suppliers-grid" class="supplier-grid"></div>
-      </div>
 
-      <p class="kicker">Engagement Fee Schedule</p>
-      <h2 class="card-title" style="font-size:1.85rem; margin-bottom:4px;">Independent Verification &amp; Audit Services</h2>
-      <p class="card-sub">Settle in GBP, USD, or EUR from abroad—or locally in The Gambia via Wave, QMoney, or Afrimoney.</p>
+        <h2 class="card-title" style="font-size:1.55rem; margin-bottom:6px;">Verification Packages</h2>
+        <p class="card-sub">Pay from the UK, US, or Europe by Card—or locally in The Gambia via Wave or QMoney.</p>
 
-      <div class="fee-schedule">
-        <article class="fee-col">
-          <div>
-            <span class="kicker">I · 24-Hour Check</span>
-            <h3 class="card-title">Quote Audit</h3>
-            <div class="price-val">$49 <span class="mono" style="font-size:0.78rem;opacity:0.7">/ £39</span></div>
-            <ul class="price-points">
-              <li>Line-by-line 2026 depot check</li>
-              <li>Flags inflated &amp; weak-mix risks</li>
-              <li>Printable Verification Certificate</li>
-              <li>Custom WhatsApp reply script</li>
-            </ul>
-          </div>
-          <button type="button" class="btn btn-outline select-pkg-btn" data-pkg="quote_audit">Select Quote Audit</button>
-        </article>
-
-        <article class="fee-col featured">
-          <div>
-            <span class="kicker">II · Recommended</span>
-            <h3 class="card-title">Land &amp; Build Shield</h3>
-            <div class="price-val">$149 <span class="mono" style="font-size:0.78rem;opacity:0.7">/ £119</span></div>
-            <ul class="price-points">
-              <li>Full BOQ &amp; contractor quote audit</li>
-              <li>Alkalo &amp; Lands Office file review</li>
-              <li>Stage-gated contractor agreement</li>
-              <li>Independent Kombo site photo check</li>
-            </ul>
-          </div>
-          <button type="button" class="btn btn-terra select-pkg-btn" data-pkg="land_pack">Select Land &amp; Build Shield</button>
-        </article>
-
-        <article class="fee-col">
-          <div>
-            <span class="kicker">III · Active Builds</span>
-            <h3 class="card-title">Monthly Monitor</h3>
-            <div class="price-val">$39 <span class="mono" style="font-size:0.78rem;opacity:0.7">/ mo</span></div>
-            <ul class="price-points">
-              <li>Unlimited invoice &amp; receipt checks</li>
-              <li>Weekly GMD cement &amp; rod alerts</li>
-              <li>Milestone release sign-off log</li>
-              <li>Pause or cancel anytime</li>
-            </ul>
-          </div>
-          <button type="button" class="btn btn-teal select-pkg-btn" data-pkg="monthly_monitor">Select Monthly Monitor</button>
-        </article>
-
-        <article class="fee-col">
-          <div>
-            <span class="kicker">IV · Local Gambia B2B</span>
-            <h3 class="card-title">Verified Supplier</h3>
-            <div class="price-val">D3,000 <span class="mono" style="font-size:0.78rem;opacity:0.7">/ mo</span></div>
-            <ul class="price-points">
-              <li>Featured hardware/solar/borehole depot</li>
-              <li>Direct diaspora pro-forma leads</li>
-              <li>Local billing via Wave or QMoney</li>
-              <li>SamaKerr verification badge</li>
-            </ul>
-          </div>
-          <button type="button" class="btn btn-outline select-pkg-btn" data-pkg="supplier_listing">Apply as Supplier</button>
-        </article>
-      </div>
-
-      <div class="order-spread">
-        <div class="panel" id="sk-order-card">
-          <div class="panel-head">
-            <h3 class="card-title">Commission Verification Service</h3>
-            <span class="panel-index">24H RESPONSE</span>
-          </div>
-
-          <form id="sk-order-form" class="form-grid">
-            <div class="form-row-2">
-              <div class="field">
-                <label for="sk-name">Full Name</label>
-                <input type="text" id="sk-name" required placeholder="e.g. Mariama Ceesay" />
-              </div>
-              <div class="field">
-                <label for="sk-contact">WhatsApp Number or Email</label>
-                <input type="text" id="sk-contact" required placeholder="+44 7... or +220 3..." />
-              </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div>
+              <span class="price-tier">24-Hour Check</span>
+              <h3 class="card-title">Quote Audit</h3>
+              <div class="price-val">$49 <span style="font-size:0.86rem;color:var(--ink-muted)">/ £39</span></div>
+              <ul class="price-points">
+                <li>Line-by-line 2026 depot check</li>
+                <li>Flags inflated &amp; weak-mix risks</li>
+                <li>Printable PDF Certificate</li>
+                <li>WhatsApp reply script</li>
+              </ul>
             </div>
+            <button type="button" class="btn btn-outline select-pkg-btn" data-pkg="quote_audit">Select Audit</button>
+          </article>
 
-            <div class="form-row-2">
-              <div class="field">
-                <label for="sk-zone">Plot / Area in The Gambia</label>
-                <input type="text" id="sk-zone" placeholder="e.g. Brufut Heights / Brusubi Phase 2" />
-              </div>
-              <div class="field">
-                <label for="sk-package">Engagement Package</label>
-                <select id="sk-package">
-                  <option value="quote_audit">24-Hour Contractor Quote Audit ($49 / £39)</option>
-                  <option value="land_pack">Land Due-Diligence &amp; Milestone Shield ($149 / £119)</option>
-                  <option value="monthly_monitor">Active Build Monthly Monitor ($39/mo)</option>
-                  <option value="supplier_listing">Verified Gambian Supplier Listing (D3,000/mo)</option>
-                </select>
-              </div>
+          <article class="price-card featured">
+            <div>
+              <span class="price-tier">Most Popular</span>
+              <h3 class="card-title">Land &amp; Build Shield</h3>
+              <div class="price-val">$149 <span style="font-size:0.86rem;color:var(--ink-muted)">/ £119</span></div>
+              <ul class="price-points">
+                <li>Full BOQ &amp; contractor quote audit</li>
+                <li>Alkalo &amp; Lands Office file review</li>
+                <li>Stage-gated builder agreement</li>
+                <li>Kombo site photo inspection</li>
+              </ul>
             </div>
+            <button type="button" class="btn btn-teal select-pkg-btn" data-pkg="land_pack">Select Shield</button>
+          </article>
 
-            <div class="form-row-2">
-              <div class="field">
-                <label for="sk-payment">Payment Rail</label>
-                <select id="sk-payment">
-                  <option value="Diaspora Card / Stripe (GBP/USD/EUR)">Diaspora Card / Stripe (GBP / USD / EUR)</option>
-                  <option value="Wave Gambia (+220)">Wave Gambia (+220 Mobile Money)</option>
-                  <option value="QMoney / Afrimoney (+220)">QMoney / Afrimoney (+220)</option>
-                  <option value="Bank Transfer (UK/US/EU)">Bank Transfer (UK / US / EU)</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="sk-ref">Wave / Payment Reference (optional)</label>
-                <input type="text" id="sk-ref" placeholder="Leave blank to receive payment link" />
-              </div>
+          <article class="price-card">
+            <div>
+              <span class="price-tier">Active Builds</span>
+              <h3 class="card-title">Monthly Monitor</h3>
+              <div class="price-val">$39 <span style="font-size:0.86rem;color:var(--ink-muted)">/mo</span></div>
+              <ul class="price-points">
+                <li>Unlimited invoice checks</li>
+                <li>Weekly GMD price alerts</li>
+                <li>Milestone sign-off log</li>
+                <li>Cancel anytime</li>
+              </ul>
             </div>
+            <button type="button" class="btn btn-outline select-pkg-btn" data-pkg="monthly_monitor">Select Monitor</button>
+          </article>
 
-            <div class="field">
-              <label for="sk-notes">Build Stage / Details</label>
-              <textarea id="sk-notes" rows="3" placeholder="Tell us your build stage, plot location, or paste contractor claims to verify."></textarea>
+          <article class="price-card">
+            <div>
+              <span class="price-tier">Local Gambia B2B</span>
+              <h3 class="card-title">Verified Supplier</h3>
+              <div class="price-val">D3,000 <span style="font-size:0.86rem;color:var(--ink-muted)">/mo</span></div>
+              <ul class="price-points">
+                <li>Featured Kombo depot listing</li>
+                <li>Direct diaspora pro-forma leads</li>
+                <li>Pay via Wave or QMoney</li>
+                <li>Verified trust badge</li>
+              </ul>
             </div>
-
-            <button type="submit" class="btn btn-terra">Submit Request to SamaKerr Desk</button>
-            <div id="sk-order-alert" class="alert-banner" role="alert"></div>
-            <div id="sk-order-actions" style="display:none; gap:10px; flex-wrap:wrap;"></div>
-          </form>
+            <button type="button" class="btn btn-outline select-pkg-btn" data-pkg="supplier_listing">Apply</button>
+          </article>
         </div>
 
-        <aside class="panel-subtle">
-          <div class="panel-head">
-            <h3 class="card-title" style="font-size:1.25rem;">Independent Guarantee</h3>
-            <span class="panel-index">BANJUL · LONDON</span>
+        <div class="order-spread">
+          <div class="card" id="sk-order-card">
+            <h3 class="card-title">Request a verification service</h3>
+            <p class="card-sub">Receive payment link and WhatsApp confirmation immediately.</p>
+
+            <form id="sk-order-form" class="form-grid">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="sk-name">Full name</label>
+                  <input type="text" id="sk-name" required placeholder="Mariama Ceesay" />
+                </div>
+                <div class="field">
+                  <label for="sk-contact">WhatsApp or email</label>
+                  <input type="text" id="sk-contact" required placeholder="+44 7... or +220 3..." />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="sk-zone">Plot area in The Gambia</label>
+                  <input type="text" id="sk-zone" placeholder="Brufut Heights / Brusubi" />
+                </div>
+                <div class="field">
+                  <label for="sk-package">Package</label>
+                  <select id="sk-package">
+                    <option value="quote_audit">Contractor Quote Audit ($49 / £39)</option>
+                    <option value="land_pack">Land &amp; Build Shield ($149 / £119)</option>
+                    <option value="monthly_monitor">Monthly Build Monitor ($39/mo)</option>
+                    <option value="supplier_listing">Verified Supplier Listing (D3,000/mo)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="sk-payment">Payment method</label>
+                  <select id="sk-payment">
+                    <option value="Diaspora Card / Stripe (GBP/USD/EUR)">Card / Stripe (GBP / USD / EUR)</option>
+                    <option value="Wave Gambia (+220)">Wave Gambia (+220)</option>
+                    <option value="QMoney / Afrimoney (+220)">QMoney / Afrimoney (+220)</option>
+                    <option value="Bank Transfer (UK/US/EU)">Bank Transfer (UK / US / EU)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="sk-ref">Payment reference (optional)</label>
+                  <input type="text" id="sk-ref" placeholder="Leave blank for payment link" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="sk-notes">Details</label>
+                <textarea id="sk-notes" rows="3" placeholder="Share your build stage or paste contractor notes."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-teal">Submit request</button>
+              <div id="sk-order-alert" class="alert-banner" role="alert"></div>
+              <div id="sk-order-actions" style="display:none; gap:10px; flex-wrap:wrap;"></div>
+            </form>
           </div>
-          <div class="stage-list" style="border-top:none;margin-bottom:0;">
-            <div class="stage-row">
-              <div class="stage-top"><span>Zero Contractor Commissions</span></div>
-              <div class="stage-gate" style="color:var(--ink-2)">SamaKerr works exclusively for the property owner—never taking hidden kickbacks from builders or brokers.</div>
+
+          <aside class="card" style="background:var(--bg-soft);">
+            <h3 class="card-title">Independent by design</h3>
+            <p class="card-sub">Built to protect diaspora and local property owners.</p>
+            <div style="display:grid; gap:16px; font-size:0.9rem; color:var(--ink-2);">
+              <div>
+                <strong style="color:var(--ink); display:block;">Zero builder kickbacks</strong>
+                We work only for the property owner—never taking commissions from contractors or land brokers.
+              </div>
+              <div>
+                <strong style="color:var(--ink); display:block;">Diaspora &amp; local rails</strong>
+                Pay easily in GBP, USD, or EUR from abroad, or locally via Wave, QMoney, or Afrimoney.
+              </div>
+              <div>
+                <strong style="color:var(--ink); display:block;">24-hour delivery</strong>
+                Printable PDF verification certificate + polite WhatsApp scripts ready to forward.
+              </div>
             </div>
-            <div class="stage-row">
-              <div class="stage-top"><span>Diaspora &amp; Local Settlement</span></div>
-              <div class="stage-gate" style="color:var(--ink-2)">Pay securely in GBP, USD, or EUR from abroad, or settle locally in Dalasi via Wave, QMoney, or Afrimoney.</div>
-            </div>
-            <div class="stage-row" style="border-bottom:none;">
-              <div class="stage-top"><span>24-Hour Verified Handover</span></div>
-              <div class="stage-gate" style="color:var(--ink-2)">Receive a printable PDF verification certificate plus ready-to-send WhatsApp negotiation scripts.</div>
-            </div>
-          </div>
-        </aside>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- VIEW 4: OPERATOR DESK -->
-    <section id="view-operator" class="view-panel">
-      <div style="display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:14px; margin-bottom:24px;">
-        <div>
-          <p class="kicker">Autonomous Operations</p>
-          <h1 style="font-size:clamp(2rem,3.4vw,2.8rem);margin-bottom:6px;">Operator Desk &amp; Live GMD Price Index</h1>
-          <p class="hero-lead" style="margin-bottom:0;">Generate weekly diaspora briefs, configure Stripe + Wave links, and maintain live Kombo depot prices.</p>
+    <section id="view-operator" class="view-panel section-pad">
+      <div class="container">
+        <div class="section-head" style="max-width:none; display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:14px;">
+          <div>
+            <h2>Operator Desk</h2>
+            <p>Generate weekly diaspora briefs, configure Stripe + Wave links, and update live GMD depot rates.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-refresh-sk">Refresh</button>
         </div>
-        <button type="button" class="btn btn-outline btn-sm" id="btn-refresh-sk">Refresh</button>
-      </div>
 
-      <div class="kpi-strip">
-        <div class="kpi-cell">
-          <div class="kpi-label">Quotes Audited</div>
-          <div class="kpi-val" id="sk-kpi-audits">0</div>
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-label">Quotes Audited</div>
+            <div class="kpi-val" id="sk-kpi-audits">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Savings Spotted (GMD)</div>
+            <div class="kpi-val" id="sk-kpi-gmd">D0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Savings Spotted (USD)</div>
+            <div class="kpi-val" id="sk-kpi-usd">$0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Service Pipeline</div>
+            <div class="kpi-val" id="sk-kpi-pipe">$0</div>
+          </div>
         </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Savings Spotted (GMD)</div>
-          <div class="kpi-val" id="sk-kpi-gmd">D0</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Savings Spotted (USD)</div>
-          <div class="kpi-val" id="sk-kpi-usd">$0</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Service Pipeline</div>
-          <div class="kpi-val" id="sk-kpi-pipe">$0</div>
-        </div>
-      </div>
 
-      <div style="display:grid; gap:24px;">
-        <div class="split-grid" style="grid-template-columns:1fr 1fr;">
-          <div class="panel-subtle">
-            <div class="panel-head">
-              <h2 class="card-title" style="font-size:1.28rem;">Weekly Diaspora Content Agent</h2>
-              <span class="panel-index">3 CHANNELS</span>
+        <div style="display:grid; gap:22px;">
+          <div class="split-grid" style="grid-template-columns:1fr 1fr;">
+            <div class="card">
+              <h3 class="card-title">Weekly Diaspora Content Agent</h3>
+              <p class="card-sub">Generates WhatsApp Broadcast, Facebook Group Post, and 45s TikTok script from live GMD prices.</p>
+              <button type="button" class="btn btn-teal btn-sm" id="btn-gen-brief">Generate content pack</button>
+              <div id="brief-output-wrap" hidden style="margin-top:14px;">
+                <div style="display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap;">
+                  <button type="button" class="btn btn-outline btn-sm brief-tab active" data-channel="whatsappBroadcast">WhatsApp</button>
+                  <button type="button" class="btn btn-outline btn-sm brief-tab" data-channel="facebookPost">Facebook</button>
+                  <button type="button" class="btn btn-outline btn-sm brief-tab" data-channel="tiktokScript">TikTok</button>
+                  <button type="button" class="btn btn-teal btn-sm" id="btn-copy-brief">Copy</button>
+                </div>
+                <div id="brief-text" class="script-box" style="margin-top:0; max-height:240px; overflow-y:auto;"></div>
+              </div>
             </div>
-            <p class="card-sub">Generates this week's WhatsApp Broadcast, Facebook Group Post, and 45s TikTok script from live GMD prices.</p>
-            <button type="button" class="btn btn-terra btn-sm" id="btn-gen-brief">Generate Weekly Content Pack</button>
-            <div id="brief-output-wrap" hidden style="margin-top:14px;">
-              <div style="display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap;">
-                <button type="button" class="btn btn-outline btn-sm brief-tab active" data-channel="whatsappBroadcast">WhatsApp</button>
-                <button type="button" class="btn btn-outline btn-sm brief-tab" data-channel="facebookPost">Facebook</button>
-                <button type="button" class="btn btn-outline btn-sm brief-tab" data-channel="tiktokScript">TikTok Script</button>
-                <button type="button" class="btn btn-teal btn-sm" id="btn-copy-brief">Copy</button>
-              </div>
-              <div id="brief-text" class="script-box" style="margin-top:0; max-height:240px; overflow-y:auto;"></div>
+
+            <div class="card">
+              <h3 class="card-title">Payments &amp; WhatsApp</h3>
+              <p class="card-sub">Connect Diaspora Stripe links + Wave / Modem Pay + WhatsApp Business number.</p>
+              <form id="sk-settings-form" class="form-grid">
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="sk-set-wa">WhatsApp Business</label>
+                    <input type="text" id="sk-set-wa" placeholder="+2203000000" />
+                  </div>
+                  <div class="field">
+                    <label for="sk-set-wave">Wave / Modem Pay Link</label>
+                    <input type="url" id="sk-set-wave" placeholder="https://pay.modempay.com/..." />
+                  </div>
+                </div>
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="sk-set-s1">$49 Quote Audit Link</label>
+                    <input type="url" id="sk-set-s1" placeholder="https://buy.stripe.com/..." />
+                  </div>
+                  <div class="field">
+                    <label for="sk-set-s2">$149 Land Shield Link</label>
+                    <input type="url" id="sk-set-s2" placeholder="https://buy.stripe.com/..." />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="sk-set-webhook">Alert Webhook URL</label>
+                  <input type="url" id="sk-set-webhook" placeholder="https://hooks.slack.com/..." />
+                </div>
+                <button type="submit" class="btn btn-teal btn-sm">Save settings</button>
+                <div id="sk-set-alert" class="alert-banner" role="alert"></div>
+              </form>
             </div>
           </div>
 
-          <div class="panel-subtle">
-            <div class="panel-head">
-              <h2 class="card-title" style="font-size:1.28rem;">Payment &amp; WhatsApp Rails</h2>
-              <span class="panel-index">DUAL RAILS</span>
+          <div class="card">
+            <h3 class="card-title" style="margin-bottom:14px;">Client service orders</h3>
+            <div style="overflow-x:auto;">
+              <table class="clean-table">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Area</th>
+                    <th>Package</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="sk-orders-body"></tbody>
+              </table>
             </div>
-            <form id="sk-settings-form" class="form-grid">
-              <div class="form-row-2">
-                <div class="field">
-                  <label for="sk-set-wa">WhatsApp Business (+220 / UK)</label>
-                  <input type="text" id="sk-set-wa" placeholder="+2203000000" />
-                </div>
-                <div class="field">
-                  <label for="sk-set-wave">Wave / Modem Pay Link</label>
-                  <input type="url" id="sk-set-wave" placeholder="https://pay.modempay.com/..." />
-                </div>
-              </div>
-              <div class="form-row-2">
-                <div class="field">
-                  <label for="sk-set-s1">$49 Quote Audit Stripe Link</label>
-                  <input type="url" id="sk-set-s1" placeholder="https://buy.stripe.com/..." />
-                </div>
-                <div class="field">
-                  <label for="sk-set-s2">$149 Land Shield Stripe Link</label>
-                  <input type="url" id="sk-set-s2" placeholder="https://buy.stripe.com/..." />
-                </div>
-              </div>
-              <div class="field">
-                <label for="sk-set-webhook">Alert Webhook URL (n8n / Slack / Telegram)</label>
-                <input type="url" id="sk-set-webhook" placeholder="https://hooks.slack.com/..." />
-              </div>
-              <button type="submit" class="btn btn-teal btn-sm">Save Payment &amp; Agent Settings</button>
-              <div id="sk-set-alert" class="alert-banner" role="alert"></div>
-            </form>
           </div>
-        </div>
 
-        <div class="panel-subtle">
-          <div class="panel-head">
-            <h2 class="card-title" style="font-size:1.28rem;">Client Service Orders</h2>
-            <span class="panel-index">DIASPORA &amp; LOCAL</span>
+          <div class="card">
+            <h3 class="card-title">Live 2026 Gambian Material Price Index</h3>
+            <p class="card-sub">Edit any depot price to update the estimator, quote auditor, and weekly brief live.</p>
+            <div style="overflow-x:auto;">
+              <table class="clean-table">
+                <thead>
+                  <tr>
+                    <th>Material</th>
+                    <th>Min (GMD)</th>
+                    <th>Typical (GMD)</th>
+                    <th>Max (GMD)</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="sk-index-body"></tbody>
+              </table>
+            </div>
           </div>
-          <div style="overflow-x:auto;">
-            <table class="clean-table">
-              <thead>
-                <tr>
-                  <th>Client &amp; Contact</th>
-                  <th>Area</th>
-                  <th>Package</th>
-                  <th>Payment Rail</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody id="sk-orders-body"></tbody>
-            </table>
-          </div>
-        </div>
 
-        <div class="panel-subtle">
-          <div class="panel-head">
-            <h2 class="card-title" style="font-size:1.28rem;">Live 2026 Gambian Material Price Index</h2>
-            <span class="panel-index">EDITABLE</span>
+          <div class="card">
+            <h3 class="card-title" style="margin-bottom:12px;">Automation log</h3>
+            <div id="sk-log-body" class="log-list"></div>
           </div>
-          <div style="overflow-x:auto;">
-            <table class="clean-table">
-              <thead>
-                <tr>
-                  <th>Material</th>
-                  <th>Min (GMD)</th>
-                  <th>Typical (GMD)</th>
-                  <th>Max (GMD)</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody id="sk-index-body"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="panel-subtle">
-          <div class="panel-head">
-            <h2 class="card-title" style="font-size:1.28rem;">Automation Activity Log</h2>
-            <span class="panel-index">RECENT EVENTS</span>
-          </div>
-          <div id="sk-log-body" class="log-list"></div>
         </div>
       </div>
     </section>
@@ -627,8 +578,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>SAMAKERR · The Gambia Construction Cost Index &amp; Verification Desk</span>
-      <span>Weekly Cron Ready · Printable Certificates · Stripe + Wave/Modem Pay Ready</span>
+      <span>SamaKerr — The Gambia Build &amp; Verification Hub</span>
+      <span>Built for diaspora &amp; local property owners</span>
     </div>
   </footer>
 

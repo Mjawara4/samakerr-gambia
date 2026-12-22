@@ -181,6 +181,7 @@
   });
 
   document.getElementById('btn-go-auditor').addEventListener('click', () => switchView('auditor'));
+  document.getElementById('btn-hero-auditor')?.addEventListener('click', () => switchView('auditor'));
 
   function renderQuoteAudit(audit) {
     lastQuoteAudit = audit;
