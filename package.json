@@ -1,0 +1,14 @@
+{
+  "name": "samakerr-gambia",
+  "version": "1.0.0",
+  "description": "SamaKerr — The Gambia Diaspora Construction Cost Estimator, Contractor Quote Auditor & Land Verification Hub",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "agent:brief": "node agent-runner.mjs --weekly-brief",
+    "agent:audit": "node agent-runner.mjs --audit-file sample-quote.txt --zone brufut --currency GBP"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
